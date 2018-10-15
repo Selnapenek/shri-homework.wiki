@@ -5,7 +5,7 @@
 <code>npm install</code><br>
 <code>npm start<code><br>
 
-Сервер слушает 8000 порт, обрабатывает и два get запроса на роутах:
+Сервер слушает 8000 порт, и обрабатывает два get запроса на роутах:
 <ul>
 <li>http://localhost:8000/status - возвращает время работы сервера с момента запуска в формате hh:mm:ss</li>
 <li>http://localhost:8000/api/events - возвращает events.json, при наличии корректного параметра type - возрващает отфильтованный events.json по типу событий (info/critical)</li>
