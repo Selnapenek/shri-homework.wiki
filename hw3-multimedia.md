@@ -23,7 +23,9 @@ gp - https://selnapenek.github.io/shi-hm1-responsove-desing/cctv.html<br>
 <br>Если масштабировать - то canvas+requestAnimationFrame стоит заменить на WebGL/Three.js,<br>
 css фильтры в принципе и так гибкие, но если понадобится больше контроля - WebGL,<br>
 d3 можно заменить на webanimation api.<br>
-<br><br>
+<br>
+pullrequest до всех правок - https://github.com/Selnapenek/shi-hm1-responsove-desing/pull/4
+<br>
 P.S.<br><br>
 Прокомментируйте пожалуйста этот коммит
 https://github.com/Selnapenek/shi-hm1-responsove-desing/commit/a18b71678e3a0d9855befe7bf9c250435c77e8a1 
